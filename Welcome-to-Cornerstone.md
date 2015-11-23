@@ -16,3 +16,5 @@ A list of some of the features included within Cornerstone:
 * Project journals
 * Staff holiday management
 * Expenses management
+
+Cornerstone runs on a standard web server using MySQL, Apache and PHP, but some knowledge of PHP will be required to get it up and running. Probably best to come back soon when we've made more progress in simplifying the installation process.
