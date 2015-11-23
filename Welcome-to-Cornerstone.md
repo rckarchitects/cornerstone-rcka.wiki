@@ -3,13 +3,13 @@ The Architects' Journal has recently published an article about the software and
 Please note that the platform is still at a very early stage of development, and so you are likely to find numerous bugs, glitches and other issues that may mean it doesn't quite function how you expect. You might even struggle to get 
 There's also no documentation - at least for the time being.
 A list of some of the features included within Cornerstone:
-*Time tracking / analysis
-*Invoicing
-*CRM (Customer Relationship Management) / Contacts database
-*Drawing / document issue
-*QMS (Quality Management System)
-*Task management
-*Tender preparation
-*Project journals
-*Staff holiday management
-*Expenses management
+* Time tracking / analysis
+* Invoicing
+* CRM (Customer Relationship Management) / Contacts database
+* Drawing / document issue
+* QMS (Quality Management System)
+* Task management
+* Tender preparation
+* Project journals
+* Staff holiday management
+* Expenses management
